@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav-customer {
+    color: black;
+}
+.bg {
+    background-color: #6366F1;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    
+}
+.btn-customer {
+    color: white;
+}
+.card-body {
+    margin: 4px 0;
+}

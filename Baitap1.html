@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 40px;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.218);
+        }
+        .list {
+            display: flex;
+            gap: 40px;
+        }
+        .list li,a {
+            text-decoration: none;
+            list-style: none;
+            color: black;
+            font-size: 18px;
+            border: none;
+            transition: all 0.5s ease;
+        }
+        .list a:hover {
+            transform: translateY(-5px);
+            box-shadow: 2px 4px 4px rgba(0, 0, 0, 0.392);
+        }
+        .hamburger {
+            display: flex;
+            gap: 18px;
+        }
+        .service {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 0;
+        }
+        .service h2 {
+            font-size: 64px;
+        }
+        .service p {
+            width: 505px;
+            text-align: center;
+            color: rgba(0, 0, 0, 0.304);
+        }
+        .desc {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            padding: 0 80px;
+            flex-wrap: wrap;
+        }
+        .top {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+
+        }
+        .top div {
+            width: 394px;
+        }
+        .bootom {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+        }
+        .bootom div {
+            width: 394px;
+        }
+        .primary-color {
+            color: #518581;
+            font-size: 64px;
+        }
+        .porfolio {
+            padding: 100px 50px 10px 50px;
+        }
+        .title {
+            display: flex;
+            justify-content: space-between;
+        }
+        .logan p {
+            width: 505px;
+            color: rgba(0, 0, 0, 0.459);
+        }
+        .logan span {
+            font-weight: 700;
+            color: #518581;
+            font-size: 18px;
+        }
+        .bg {
+            padding: 12px 8px;
+        }
+        .position {
+            position: relative;
+            bottom: 140px;
+            color: rgb(159, 42, 42);
+            text-align: left;
+            left: 20px;
+        }
+        
+        .tp {
+            padding-bottom: 18px;
+            position: relative;
+        }
+        .absolute {
+            position: absolute;
+            bottom: 30px;
+            text-align: left;
+            right: 120px;
+        }
+        .footer{
+            display: flex;
+            justify-content: space-around;
+            padding: 40px;
+        }
+       @media  screen and (min-width:480px) and (max-width:768px) {
+        header {
+            flex-wrap: wrap;
+            flex-direction: column;
+        }
+        .top {
+            flex-direction: column;
+            text-align: center;
+        }
+        .bootom {
+            flex-direction: column;
+            text-align: center;
+        }
+        
+       }
+    </style>
+</head>
+<body>
+    <header>
+        <section>
+            <img src="./Screenshot 2026-01-15 140000.png" alt="">
+            <span>Lalisia</span>
+        </section>
+        <nav class="nav">
+            <ul class="list">
+                <li><a href="">Product</a></li>
+                <li><a href="">Service</a></li>
+                <li><a href="">Article</a></li>
+                <li><a href="">AboutUs</a></li>
+            </ul>
+            
+        </nav>
+        <section class="hamburger">
+            <i class="fa-solid fa-trash"></i>
+            <i class="fa-solid fa-user"></i>
+
+        </section>
+        
+    </header>
+    <main>
+        <section class="service">
+            <h2>Services</h2>
+            <p>The product crafted by talented crafter and using high quality material with love inside</p>
+            <img width="1240px" src="./9b244f1a8d916ee6485e7884eb74df275ef55638.jpg" alt="">
+        </section>
+        <section class="desc">
+            <div class="top">
+                <div>
+                <h3 class="primary-color">01</h3>
+                <p>Funiture</p>
+                <p>At the ultimate smart home, you're met with technology before you even step through the front door. </p>
+
+                </div>
+                <div>
+                <h3 class="primary-color">02</h3>
+                <p>Home Decoration</p>
+                <p>Create A Calming Summer Escape With Our Luxurious Home Accessories For The Balmy Evenings.</p>
+               </div>
+               <div>
+                <h3 class="primary-color">03</h3>
+                <p>Kitchen Cabinet</p>
+                <p>Introducing the modular kitchen cabinet system. Start with our huge selection of base and wall cabinets. </p>
+               </div>
+            </div>
+            <div class="bootom">
+                 <div>
+                <h3 class="primary-color">04</h3>
+                <p>Interior Design</p>
+                <p>Innovative products often feature innovative designs that play with the patterns we are familiar. </p>
+
+                </div>
+                <div>
+                <h3 class="primary-color">05</h3>
+                <p>Exterior Design</p>
+                <p>These stylish and resilient products provide up-to-date options for roofing, siding, decking, and outdoor spaces.</p>
+               </div>
+               <div>
+                <h3 class="primary-color">06</h3>
+                <p>Kitchen Cabinet</p>
+                <p>Introducing the modular kitchen cabinet system. Start with our huge selection of base and wall cabinets. </p>
+               </div>
+
+            </div>
+
+        </section>
+        <section class="porfolio">
+            <div>
+                <p>Porfolio</p>
+            </div>
+            <div class="title">
+             <h2>Amazing project we’ve done before</h2>
+             <div class="logan">
+                <p>Pellentesque etiam blandit in tincidunt at donec. Eget ipsum dignissim placerat nisi, adipiscing mauris non.</p>
+                <span>View Porfolio</span>
+             </div>
+            </div>
+        </section>
+        <section>
+            <div class="container text-center">
+                <div class="row">
+                    <div class="col-4 bg">
+                        <img class="custo" width="505px" height="620px" src="./956b023d40759f29236f920fea9daa3b3617436d.jpg" alt="">
+                        <div class="position">
+                        <h3>Siska Kohl’s Bedroom</h3>
+                        <p>We start renovating her bedroom with minimalist concept and using combination white and wooden material</p>
+                        <p>See detail</p>
+                        </div>
+                        
+                    </div>
+                    <div class="col-8 bg">
+                        <div class="tp">
+                            <div class="row ">
+                            <div class="col">
+                                <img width="705px" height="300px" src="./737bc457503c4c99223139b9076b5cdb44a5be2a.jpg" alt="">
+                                <div class="absolute">
+                                <h3>Siska Kohl’s Bedroom</h3>
+                                <p>We start renovating her bedroom with minimalist concept and using combination white and wooden material</p>
+                                <p>See detail</p>
+                                </div>
+
+                            </div>
+                            
+                        </div>
+
+                        </div>
+                        <div class="tp">
+                            <div class="row ">
+                            <div class="col">
+                                <img width="705px" height="300px" src="./cfbff5d2adfc9b0a58d71f25e00e41a87c25e689.jpg" alt="">
+                                <div class="position">
+                                <h3>Siska Kohl’s Bedroom</h3>
+                                <p>We start renovating her bedroom with minimalist concept and using combination white and wooden material</p>
+                                <p>See detail</p>
+                                </div>
+
+                            </div>
+                            
+
+                        </div>
+                        </div>
+
+                    </div>
+                </div>
+                </div>
+        </section>
+
+    </main>
+    <footer class="footer">
+    <div>
+        <i class="fa-solid fa-cart-arrow-down"></i> Lalasia
+        <p>Lalasia is digital agency that help you make better <br>
+             experience iaculis cras in.</p>
+    </div>
+    <div>
+        <h3>Product</h3>
+        <ul>
+            <li>New Arrivals</li>
+            <li>Best Selling</li>
+            <li>Home Decor</li>
+            <li>Kitchen Set</li>
+        </ul>
+    </div>
+
+    <div>
+        <h3>Services</h3>
+        <ul>
+            <li>Catalog</li>
+            <li>Blog</li>
+            <li>FaQ</li>
+            <li>Pricing</li>
+        </ul>
+    </div>
+
+    <div>
+        <h3>Follow Us</h3>
+        <ul>
+            <li>Facebook</li>
+            </li>Zalo</li>
+            <li>Instargram</li>
+        </ul>
+    </div>
+</footer>
+    
+</body>
+</html>
